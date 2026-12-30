@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PiChord
+Comment=PiChord chord synth
+Exec=/home/pi/Desktop/PiChord/start_pichord.sh
+Path=/home/pi/Desktop/PiChord
+Icon=multimedia-audio-player
+Terminal=false
+Categories=AudioVideo;Audio;
